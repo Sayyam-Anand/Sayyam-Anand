@@ -5,11 +5,13 @@
 </a> <br>
 <div class="badge-base LI-profile-badge" data-locale="en_US" data-size="large" data-theme="dark" data-type="HORIZONTAL" data-vanity="sayyam-anand" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://in.linkedin.com/in/sayyam-anand?trk=profile-badge">Sayyam Anand</a></div><br>
 
-I'm a first-year B.Tech Computer Science student at **Jaypee Institute of Information Technology (JIIT), Noida**.
+I'm a B.Tech Computer Science student at **Jaypee Institute of Information Technology (JIIT), Noida**.
 
-I'm currently building strong fundamentals in software development, artificial intelligence, and cybersecurity. Before starting college, I developed an interest in Open-Source Intelligence (OSINT), which introduced me to structured research, source verification, and investigative thinking.
+I'm building my fundamentals in programming and computer science while exploring areas such as software development, AI, cybersecurity and GEOINT/OSINT. My interest in OSINT started with investigative exercises involving source verification, visual research and evidence-based reasoning.
 
-This GitHub documents my learning journey through projects, writeups, and experiments as I build a strong foundation in computer science, software engineering, artificial intelligence, and cybersecurity.
+I prefer understanding why something works before applying it. This also shapes how I approach projects: I want to understand the problem, define the requirements, make the decisions clear and then build and test the result.
+
+This GitHub is where I document that work. It includes learning projects, research exercises, experiments and longer-term projects as they develop.
 ---
 
 ## 🎯 Current Focus
@@ -18,8 +20,9 @@ This GitHub documents my learning journey through projects, writeups, and experi
 - Software Development
 - Artificial Intelligence & Machine Learning
 - Cybersecurity
-- Open-Source Intelligence (OSINT)
-- Building practical projects
+- Open-Source Intelligence (OSINT) and GEOINT
+- Building practical projects and documenting the process
+- Game design and product planning
 
 ---
 
@@ -49,11 +52,20 @@ This GitHub documents my learning journey through projects, writeups, and experi
 
 | Project | Status |
 |---------|--------|
+| DEEPCORE — Mining, Industry, Exploration and Survival Simulator | In Design / Pre-production |
+| OSINT Exercise Writeups | In Progress |
 | Personal Portfolio | Coming Soon |
 | C Programming Projects | Coming Soon |
-| OSINT Exercise Writeups | In Progress |
 | AI / ML Projects | Coming Soon |
 | Cybersecurity Labs | Coming Soon |
+
+### DEEPCORE
+
+DEEPCORE is my original game design project. I'm defining its core gameplay systems, progression, resource distribution, economy and platform-specific plans for a possible standalone PC game and Roblox adaptation.
+
+The project is currently in pre-production. I'm responsible for the concept and design documentation; the repository records the decisions made and the parts that still need work.
+
+[View the DEEPCORE project](https://github.com/Sayyam-Anand/DEEPCORE-Game-Development)
 
 ---
 
