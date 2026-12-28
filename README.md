@@ -30,6 +30,7 @@ This GitHub is where I document that work. It includes learning projects, resear
 ### Languages
 <div>
 <img src="https://img.shields.io/badge/-HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://shields.io"/>
 </div>
 
 > More technologies will be added as I progress through my degree.
@@ -56,7 +57,6 @@ This GitHub is where I document that work. It includes learning projects, resear
 | Personal Portfolio | Coming Soon |
 | C Programming Projects | Coming Soon |
 | AI / ML Projects | Coming Soon |
-| Cybersecurity Labs | Coming Soon |
 
 ### DEEPCORE
 
