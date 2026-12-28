@@ -19,7 +19,6 @@ This GitHub is where I document that work. It includes learning projects, resear
 - Programming (C, C++, Python)
 - Software Development
 - Artificial Intelligence & Machine Learning
-- Cybersecurity
 - Open-Source Intelligence (OSINT) and GEOINT
 - Building practical projects and documenting the process
 - Game design and product planning
@@ -73,12 +72,9 @@ The project is currently in pre-production. I'm responsible for the concept and 
 
 Currently learning:
 
-- C Programming
 - Problem Solving
 - Git & GitHub
-- Linux Fundamentals
 - AI & Machine Learning Fundamentals
-- Cybersecurity Fundamentals
 
 ---
 
